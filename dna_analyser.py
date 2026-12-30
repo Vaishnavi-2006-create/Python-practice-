@@ -21,7 +21,6 @@ for nucleotide in dna_seq():
     rna_seq=nucleotide
   else:
     uk+=1
-    return "X"
     rna_seq="X"
 print("length of dna seqequence:",len(dna_seq))
 print("the amount of GC content in the seqence is:",((gu+cyt)/(ad+thy+uk+cyt+gu))*100)
